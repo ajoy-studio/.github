@@ -52,13 +52,18 @@ help people get work done. Each product does one job and does it well.
 <table>
   <tr>
     <td valign="top">
-      <h3>🤝 The Onboard</h3>
-      <p><em>Client onboarding for freelancers, in one link.</em></p>
+      <h3>🤝 Onbordist</h3>
+      <p><em>Send one link, get signed and paid.</em></p>
       <p>
-        Create a project with your client's details, contract terms and amount, and get a shareable link.
-        Your client opens it with no account and completes three steps:
+        Onboarding for freelancers. Create a project with your client's details, contract terms and amount,
+        and get a shareable link. Your client opens it with no account and completes three steps:
         <strong>sign the agreement → pay → done</strong>.
       </p>
+      <ul>
+        <li><strong>Agreements locked at send.</strong> Every signature is tied to the exact terms the client agreed to.</li>
+        <li><strong>A record you can keep.</strong> Print the signed agreement and receipt from any project.</li>
+        <li><strong>One dashboard.</strong> Track every project from sent to signed to paid, with your earnings at a glance.</li>
+      </ul>
       <p>
         <img src="https://img.shields.io/badge/status-in%20development-F59E0B?style=flat-square" alt="In development" />
         <img src="https://img.shields.io/badge/platform-Web-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" />
@@ -83,6 +88,7 @@ help people get work done. Each product does one job and does it well.
 <p>
   <img src="https://img.shields.io/badge/TanStack%20Start-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Start" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle" />
   <img src="https://img.shields.io/badge/Better%20Auth-000000?style=for-the-badge" alt="Better Auth" />
 </p>
