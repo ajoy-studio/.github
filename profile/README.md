@@ -75,7 +75,6 @@ help people get work done. Each product does one job and does it well.
 <p>
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
   <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Bluetooth%20LE-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white" alt="Bluetooth LE" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
 </p>
 
@@ -96,11 +95,13 @@ help people get work done. Each product does one job and does it well.
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
 </p>
 
-## 🌱 How we work
+## 📫 Get in touch
 
-- **Small and focused.** Each product does one job well, without the clutter.
-- **Fewer accounts.** Our apps let you start right away, and The Onboard's clients never need to sign up.
-- **Works where you are.** Mobile apps keep working offline; web tools run in any browser.
+Have an idea, feedback or a bug to report? We'd love to hear from you.
+
+<p>
+  <a href="mailto:hello.ajoystudio@gmail.com"><img src="https://img.shields.io/badge/Email-hello.ajoystudio%40gmail.com-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email hello.ajoystudio@gmail.com" /></a>
+</p>
 
 <div align="center">
 
