@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:C2410C,100:F59E0B&text=Ajoy%20Studio&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Mobile%20apps%20and%20web%20software%2C%20built%20with%20care&descAlignY=58&descSize=18" alt="Ajoy Studio" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:C2410C,100:F59E0B&text=Ajoy%20Studio&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Made%20with%20joy&descAlignY=58&descSize=18" alt="Ajoy Studio" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Mobile-apps-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Mobile apps" />
@@ -53,17 +53,12 @@ help people get work done. Each product does one job and does it well.
   <tr>
     <td valign="top">
       <h3>🤝 Onbordist</h3>
-      <p><em>Send one link, get signed and paid.</em></p>
+      <p><em>Client onboarding for freelancers, in one link.</em></p>
       <p>
-        Onboarding for freelancers. Create a project with your client's details, contract terms and amount,
-        and get a shareable link. Your client opens it with no account and completes three steps:
+        Create a project with your client's details, contract terms and amount, and get a shareable link.
+        Your client opens it with no account and completes three steps:
         <strong>sign the agreement → pay → done</strong>.
       </p>
-      <ul>
-        <li><strong>Agreements locked at send.</strong> Every signature is tied to the exact terms the client agreed to.</li>
-        <li><strong>A record you can keep.</strong> Print the signed agreement and receipt from any project.</li>
-        <li><strong>One dashboard.</strong> Track every project from sent to signed to paid, with your earnings at a glance.</li>
-      </ul>
       <p>
         <img src="https://img.shields.io/badge/status-in%20development-F59E0B?style=flat-square" alt="In development" />
         <img src="https://img.shields.io/badge/platform-Web-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" />
