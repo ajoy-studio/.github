@@ -61,9 +61,7 @@ help people get work done. Each product does one job and does it well.
       </p>
       <p>
         <img src="https://img.shields.io/badge/status-in%20development-F59E0B?style=flat-square" alt="In development" />
-        <img src="https://img.shields.io/badge/platform-Web-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" />
-        <img src="https://img.shields.io/badge/for-freelancers-8B5CF6?style=flat-square" alt="For freelancers" />
-      </p>
+        <img src="https://img.shields.io/badge/platform-Web-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Web" />      </p>
     </td>
   </tr>
 </table>
