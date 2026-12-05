@@ -40,9 +40,7 @@ help people get work done. Each product does one job and does it well.
       </p>
       <p>
         <img src="https://img.shields.io/badge/status-in%20development-F59E0B?style=flat-square" alt="In development" />
-        <img src="https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-        <a href="https://ajoy-studio.github.io/dailyscale-privacy/"><img src="https://img.shields.io/badge/privacy-policy-6B7280?style=flat-square" alt="Privacy policy" /></a>
-      </p>
+        <img src="https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />      </p>
     </td>
   </tr>
 </table>
